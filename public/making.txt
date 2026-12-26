@@ -1,0 +1,14 @@
+Manas Shrivastav
+Aspiring Software Developer and AI/ML Enthusiast
+
+This portrait starts with a single photograph. I used its silhouette,
+brightness and fine details to distribute 66,000 points across a curved
+surface fitted to my face, hair and suit.
+
+The loading ring tracks the download of those points. A WebGL shader
+moves each point into place, then uses the slope of the surface to
+calculate how it catches the moving light. The hair and lapels pick up
+a passing sage reflection.
+
+The depth is an estimate. The gentle turn keeps the original view in
+focus because a single photo cannot show the hidden sides of my head.

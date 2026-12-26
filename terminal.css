@@ -1,0 +1,61 @@
+#terminal{--a:#9df8ac;position:fixed;right:16px;bottom:16px;z-index:9999;color:#e6ebe7;font:14px/1.5 "JetBrains Mono","Fira Code",Consolas,monospace}
+#terminal[data-theme="1"]{--a:#dea6ff}#terminal[data-theme="2"]{--a:#9bdfff}#terminal[data-theme="3"]{--a:#ffce80}
+#terminal button{cursor:pointer;font:inherit;color:var(--a);background:transparent;border:0}#terminal .launcher{border:1px solid var(--a);border-radius:14px;background:#090d0a;padding:10px 13px;font-weight:bold;font-size:20px;animation:termGlow 4s infinite alternate}
+#terminal section{position:absolute;right:0;bottom:58px;display:flex;flex-direction:column;width:min(560px,calc(100vw - 32px));height:min(620px,calc(100dvh - 96px));overflow:hidden;border:1px solid color-mix(in srgb,var(--a) 40%,transparent);border-radius:16px;background:#080b0af7;backdrop-filter:blur(18px);box-shadow:0 22px 80px #0009;transition:opacity .18s,transform .18s,display .18s allow-discrete}#terminal section[hidden]{display:none;opacity:0;transform:translateY(10px)}@starting-style{#terminal section{opacity:0;transform:translateY(10px)}}
+#terminal section.full{position:fixed;inset:6px;width:auto;height:auto}#terminal header,#terminal form,#terminal footer,#terminal nav{display:flex;align-items:center;gap:7px;padding:10px 16px;border-top:1px solid #ffffff1a}#terminal header{background:#ffffff08}#terminal small{font-size:10px;margin-left:auto;color:#b5beb6}
+#terminal header button{background:#fb8d80;border-radius:50%;width:18px;height:18px;font:14px/18px monospace;padding:0;color:#242224}#terminal header button:nth-child(2){background:#f7c660}#terminal header button:nth-child(3){background:#83d994}
+#terminal h2{font:600 clamp(16px,4vw,23px)/1.4 monospace;color:var(--a);margin:18px 18px 1px}#terminal i{font-size:12px;color:#bec7bf;margin:0 18px 12px}#terminal h2 span,#terminal .thinking{animation:termBlink 1.4s infinite alternate}#terminal .output{position:relative;flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:0 18px}#terminal .output:before{content:'01 100 010 110';position:absolute;right:2px;writing-mode:vertical-rl;opacity:.12;color:var(--a);animation:termRain 8s linear infinite;pointer-events:none}#terminal p{white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0}#terminal .boot{font-size:12px;color:#b1c1b6}#terminal .question,#terminal label{color:var(--a)}#terminal p button,#terminal nav button{font-size:12px;border:1px solid #ffffff29;border-radius:6px;padding:3px 7px;margin-left:6px}#terminal nav{flex-wrap:wrap}#terminal input{min-width:0;flex:1;font:inherit;background:transparent;color:white;border:0}#terminal footer button{font-size:11px}#terminal button[aria-pressed=true]{text-decoration:underline}#terminal button:disabled{opacity:.45}#terminal :focus-visible{outline:2px solid var(--a);outline-offset:2px}
+@keyframes termBlink{to{opacity:.3}}@keyframes termRain{to{transform:translateY(55px)}}@keyframes termGlow{to{box-shadow:0 0 12px color-mix(in srgb,var(--a) 32%,transparent)}}@media(prefers-reduced-motion:reduce){#terminal *{animation:none!important;transition:none!important}}
+#terminal .output > p { position: static; opacity: 1; }
+#terminal .launcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 5px 14px 5px 5px;
+  border: 1px solid color-mix(in srgb, var(--a) 44%, #18211b);
+  border-radius: 28px;
+  background: linear-gradient(115deg, #26322b, #101612 65%);
+  color: #f1f6ed;
+  box-shadow: inset 0 1px 0 #ffffff19, 0 5px 22px #0005;
+  font: 600 14px/1.2 system-ui, sans-serif;
+  animation: none;
+  transition: transform .2s, border-color .2s;
+}
+#terminal .prompt-key {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--a);
+  color: #102016;
+  font: bold 17px/1 monospace;
+  animation: termGlow 4s ease-in-out infinite alternate;
+}
+#terminal .launch-arrow { color: var(--a); transition: transform .2s; }
+@media (hover: hover) {
+  #terminal .launcher:hover { transform: translateY(-2px); border-color: var(--a); }
+  #terminal .launcher:hover .launch-arrow { transform: translate(2px,-2px); }
+}
+#terminal .launcher:active { transform: scale(.97); }
+@media (max-width: 600px) {
+  #terminal .launcher { min-height: 44px; gap: 7px; font-size: 13px; padding-right: 11px; }
+  #terminal .prompt-key { width: 32px; height: 32px; }
+}
+#terminal .mini-terminal {
+  position:relative; display:flex; align-items:flex-end; flex:none;
+  width:40px; height:32px; padding:0 4px 3px; border-radius:8px;
+  border:1px solid color-mix(in srgb,var(--a) 50%,transparent);
+  background:linear-gradient(to bottom,#26332c 8px,#0a100d 8px);
+  color:var(--a); font:600 12px/1.2 monospace;
+}
+#terminal .mini-terminal::before {
+  content:''; position:absolute; top:3px; left:5px; width:3px; height:3px;
+  border-radius:50%; background:#deb595; box-shadow:5px 0 #cdca9e,10px 0 var(--a);
+}
+#terminal .mini-command { width:0; overflow:hidden; transition:width .32s steps(2,end); }
+#terminal .launcher:is(:hover,:focus-visible,:active) .mini-command { width:2ch; }
+#terminal .mini-caret { animation:termBlink 1.2s ease-in-out infinite alternate; }
+#terminal .launcher .launch-arrow { display:grid; place-items:center; width:23px; height:23px; border-radius:50%; background:#ffffff0c; border:1px solid #ffffff21; }
+#terminal .launcher .invite { padding-left:2px; }

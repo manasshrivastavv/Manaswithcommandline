@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+check-*.png
+
+
+manas.jpg
+depth.onnx

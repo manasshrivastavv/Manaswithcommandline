@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Manas Shrivastav | Aspiring Software Developer and Full Stack Developer. An interactive portrait in 66,000 dots.">
+<title>Manas Shrivastav</title>
+<script type="module" src="/greeting.js"></script>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/projects/projects.css">
+</head>
+<body>
+<main>
+<div id="home" class="page" data-phase="loading">
+<div class="stage" aria-hidden="true"></div>
+<div class="loader" role="progressbar" aria-label="Loading the dots" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+<svg viewBox="-110 -110 220 220"></svg>
+<span class="counter">000</span><span class="label">66,000 dots</span>
+</div>
+<div class="speech" hidden>
+<button id="world-intro" aria-pressed="false" aria-expanded="false" aria-controls="intro-transcript">What about Manas' world?</button>
+<button id="replay" aria-label="Replay short introduction">Replay intro</button>
+<button id="stop-intro" hidden>Stop</button>
+<button id="sound" aria-pressed="false">Mute</button>
+</div>
+<div class="caption" aria-live="polite"></div>
+<section id="intro-transcript" aria-label="About Manas" hidden>
+<button id="close-intro" aria-label="Close introduction">Close &#215;</button>
+<h2>A little about me</h2>
+<div id="intro-transcript-copy"></div>
+</section>
+<a class="logo" href="./">Manas.</a>
+<h1 aria-label="Manas Shrivastav"><span>Manas</span> <span>Shrivastav</span></h1>
+<p class="tagline">Aspiring Software Developer <span>Full Stack Developer</span></p>
+<p class="hint">Move the light</p>
+<a class="projects-link" href="#projects">UI Projects &#8595;</a>
+</div>
+<article id="projects" class="page project" aria-label="UI projects" aria-roledescription="carousel">
+<header><a href="#home">Manas.</a><a href="#console-projects">Console Projects &#8595;</a><a href="#home">Home &#8593;</a></header>
+<div class="art" aria-hidden="true"></div>
+<div class="slides" aria-live="polite" aria-atomic="true">
+<section class="intro"><h2>UI Projects</h2><p>Interactive experiences</p></section>
+<section hidden>
+<div class="category">Civic finance &nbsp; / &nbsp; Team project</div>
+<h2>SANCHAY</h2>
+<p>Find government schemes that fit your goals. Compare benefits, check eligibility and explore savings options across India.</p>
+<div class="stack">React &nbsp; / &nbsp; FastAPI &nbsp; / &nbsp; MongoDB</div>
+<div class="actions"><a class="demo" href="https://sanchayx.vercel.app/" target="_blank" rel="noopener">Live demo â†—</a><a class="source" href="https://github.com/manasshrivastavv/SANCHAY" target="_blank" rel="noopener">GitHub â†—</a></div>
+</section>
+<section hidden>
+<div class="category">Fraud detection</div>
+<h2>FraudScope AI</h2>
+<p>Analyze financial ads for signs of fraud, inspect flagged claims and trace connections between suspicious advertisers.</p>
+<div class="stack">React / Python / FastAPI</div>
+<div class="actions"><a class="demo" href="https://fraudscopeai.vercel.app/" target="_blank" rel="noopener">Live demo â†—</a><a class="source" href="https://github.com/manasshrivastavv/FRAUDSCOPEAI" target="_blank" rel="noopener">GitHub â†—</a></div>
+</section>
+<section hidden>
+<div class="category">Community reporting</div>
+<h2>CivicPulse AI</h2>
+<p>Report local problems, find them on a city map and track how the municipality responds. AI helps prioritize incoming reports.</p>
+<div class="stack">React / Leaflet / FastAPI</div>
+<div class="actions"><a class="source" href="https://github.com/manasshrivastavv/CivicPulseAI" target="_blank" rel="noopener">GitHub â†—</a></div>
+</section>
+</div>
+<footer>
+<button class="prev" aria-label="Previous project" disabled>&#8592;</button>
+<div class="progress"><span class="number">00 / 03</span><div class="track"><i></i></div></div>
+<span class="instruction">Scroll to explore</span>
+<button class="next" aria-label="Next project">&#8594;</button>
+</footer>
+</article>
+<section id="console-projects" aria-labelledby="console-title">
+<a href="#projects">&#8593; UI Projects</a>
+<h2 id="console-title">Console Projects</h2>
+<div class="console-browser">
+<details name="console-selection" open>
+  <summary>Marks Moderation Utility</summary>
+  <div class="console-detail">
+    <span class="console-language">C++</span>
+    <h3>Marks Moderation Utility</h3>
+    <p>Compare class averages and standard deviations before and after adding points or scaling marks across subjects.</p>
+    <ul><li>Subject marks</li><li>Mean & standard deviation</li><li>Moderated results</li></ul>
+    <a href="https://github.com/manasshrivastavv/Marks-Moderation-Utility" target="_blank" rel="noopener">View on GitHub &#8599;</a>
+  </div>
+</details>
+<details name="console-selection">
+  <summary>College Attendance Management</summary>
+  <div class="console-detail">
+    <span class="console-language">C</span>
+    <h3>College Attendance Management</h3>
+    <p>Mark students present or absent, find a student by ID, and sort the class by attendance percentage.</p>
+    <ul><li>Student ID</li><li>Attendance records</li><li>Percentage ranking</li></ul>
+    <a href="https://github.com/manasshrivastavv/CollegeAttendenceManagement" target="_blank" rel="noopener">View on GitHub &#8599;</a>
+  </div>
+</details>
+<details name="console-selection">
+  <summary>Bus Booking System</summary>
+  <div class="console-detail">
+    <span class="console-language">C++</span>
+    <h3>Bus Booking System</h3>
+    <p>Manage buses and bookings through a console menu. The project keeps bus listings and reservations in text files.</p>
+    <ul><li>Bus listings</li><li>Booking records</li><li>Admin panel</li></ul>
+    <a href="https://github.com/manasshrivastavv/BusbookingsystemC-" target="_blank" rel="noopener">View on GitHub &#8599;</a>
+  </div>
+</details>
+<details name="console-selection">
+  <summary>Student & Result Management</summary>
+  <div class="console-detail">
+    <span class="console-language">Python</span>
+    <h3>Student & Result Management</h3>
+    <p>Two Python scripts manage student records and exam results. The results script converts subject marks into a percentage and letter grade.</p>
+    <ul><li>Student records</li><li>Subject marks</li><li>Letter grades</li></ul>
+    <a href="https://github.com/manasshrivastavv/Pythonproject" target="_blank" rel="noopener">View on GitHub &#8599;</a>
+  </div>
+</details>
+<details name="console-selection">
+  <summary>Social Media Video Downloader</summary>
+  <div class="console-detail">
+    <span class="console-language">Python</span>
+    <h3>Social Media Video Downloader</h3>
+    <p>Download videos from YouTube, Instagram and Facebook as MP4 files using the terminal script or the interactive Jupyter notebook.</p>
+    <ul><li>Video links</li><li>Platform detection</li><li>MP4 output</li></ul>
+    <a href="https://github.com/manasshrivastavv/Social_media_video_downloader" target="_blank" rel="noopener">View on GitHub &#8599;</a>
+  </div>
+</details>
+<details name="console-selection">
+  <summary>Campus Sarthi</summary>
+  <div class="console-detail">
+    <span class="console-language">C++</span>
+    <h3>Campus Sarthi</h3>
+    <p>Explore college orientation information through student, department and campus guide modules, with feedback and administration tools.</p>
+    <ul><li>Departments</li><li>Campus guide</li><li>Student feedback</li></ul>
+    <a href="https://github.com/manasshrivastavv/CollegemanagementsydtemC-" target="_blank" rel="noopener">View on GitHub &#8599;</a>
+  </div>
+</details>
+</div>
+</section>
+<section id="skills" aria-labelledby="skills-heading">
+  <header><a href="#console-projects">&#8593; Console Projects</a><a href="#home">Home &#8593;</a></header>
+  <div class="skills-layout">
+    <div class="skills-copy">
+      <h2 id="skills-heading">Skills</h2>
+      <p>Choose SKILL or WORKING ON to explore.</p>
+      <ul id="skill-avatars" hidden></ul>
+    </div>
+    <div class="skills-photo">
+      <img src="/skill-boxes.png" loading="lazy" alt="Portrait holding a SKILL box on the left and a WORKING ON box on the right.">
+      <canvas aria-hidden="true"></canvas>
+      <button class="skill-box" aria-label="Open skills box" aria-controls="skill-avatars" aria-expanded="false"></button>
+    </div>
+  </div>
+</section>
+<script type="module" src="/projects/skills-page.js"></script>
+<script type="module" src="/projects/console.js"></script>
+</main>
+<section id="certificates" aria-labelledby="certificates-title">
+  <header><a href="#skills">↑ Skills</a><a href="#home">Home ↑</a></header>
+  <h2 id="certificates-title">Certificates</h2>
+  <p class="certificates-intro">A few milestones from my learning journey.</p>
+  <div class="certificate-grid">
+    <article class="certificate-card">
+      <div class="certificate-image"><img src="/hackindia-certificate.png" alt="HackIndia 2026 certificate for Manas Shrivastav"></div>
+      <h3>HackIndia 2026</h3><a href="/hackindia-certificate.png" target="_blank" rel="noopener">Open certificate ↗</a>
+    </article>
+    <article class="certificate-card">
+      <div class="certificate-image"><iframe src="/python-basic-certificate.pdf#toolbar=0" title="Python Basic certificate preview"></iframe></div>
+      <h3>Python Basic</h3><a href="/python-basic-certificate.pdf" target="_blank" rel="noopener">Open certificate ↗</a>
+      <a href="/python-basic-certificate.pdf" download>Download PDF ↓</a>
+    </article>
+  </div>
+</section>
+<section id="resume" aria-labelledby="resume-title">
+  <header>
+    <a href="#certificates">&#8593; Certificates</a>
+    <nav class="resume-nav-right" aria-label="Resume navigation">
+      <a href="#contact">Contact &#8595;</a>
+      <a href="#home">Home &#8593;</a>
+    </nav>
+  </header>
+  <div class="resume-layout">
+    <div class="resume-dossier">
+      <span class="resume-eyebrow"><i aria-hidden="true"></i>CURRICULUM VITAE &#183; 2026</span>
+      <h2 id="resume-title" class="resume-title-sweep">My <em>resume.</em></h2>
+      <p class="resume-lead">B.Tech CSE undergraduate from Jaipur building full-stack web apps, AI tools, and practical software.</p>
+      <div class="resume-stats" aria-label="Resume highlights">
+        <div class="resume-stat">
+          <strong data-count="9.11" data-decimals="2">9.11</strong>
+          <span>SGPA &#183; Sem 2</span>
+        </div>
+        <div class="resume-stat">
+          <strong data-count="7" data-suffix="+">7+</strong>
+          <span>Hackathons</span>
+        </div>
+        <div class="resume-stat">
+          <strong data-count="63">63</strong>
+          <span>LeetCode Solved</span>
+        </div>
+        <div class="resume-stat">
+          <strong data-count="2029">2029</strong>
+          <span>Expected Grad</span>
+        </div>
+      </div>
+      <div class="resume-tabs-shell">
+        <div class="resume-tablist" role="tablist" aria-label="Resume sections">
+          <span class="resume-tab-indicator" aria-hidden="true"></span>
+          <button id="rtab-exp" class="resume-tab" type="button" role="tab" aria-selected="true" aria-controls="rpanel-exp">Experience</button>
+          <button id="rtab-edu" class="resume-tab" type="button" role="tab" aria-selected="false" aria-controls="rpanel-edu" tabindex="-1">Education</button>
+          <button id="rtab-ach" class="resume-tab" type="button" role="tab" aria-selected="false" aria-controls="rpanel-ach" tabindex="-1">Highlights</button>
+          <button id="rtab-stk" class="resume-tab" type="button" role="tab" aria-selected="false" aria-controls="rpanel-stk" tabindex="-1">Stack</button>
+        </div>
+        <div id="rpanel-exp" class="resume-tabpanel" role="tabpanel" aria-labelledby="rtab-exp">
+          <article class="dossier-item">
+            <div class="dossier-row">
+              <h3>Python Programming Intern</h3>
+              <span class="dossier-tag">2026</span>
+            </div>
+            <p class="dossier-sub">Grras Solutions Pvt. Ltd. &#183; Jaipur, Rajasthan</p>
+            <p class="dossier-desc">Completed Python programming internship with distinction, building scripting and problem-solving fundamentals.</p>
+            <div><span class="dossier-note">&#10003; Completion certificate earned &#183; Nov 2026</span></div>
+          </article>
+        </div>
+        <div id="rpanel-edu" class="resume-tabpanel" role="tabpanel" aria-labelledby="rtab-edu" hidden>
+          <article class="dossier-item">
+            <div class="dossier-row">
+              <h3>Arya College of Engineering</h3>
+              <span class="dossier-tag">Expected 2029</span>
+            </div>
+            <p class="dossier-sub">B.Tech in Computer Science and Engineering</p>
+            <div class="sgpa-bars">
+              <div class="sgpa-row">
+                <span>Semester 1</span>
+                <div class="sgpa-track"><i class="sgpa-fill" data-width="81.1%"></i></div>
+                <span class="sgpa-val">8.11</span>
+              </div>
+              <div class="sgpa-row">
+                <span>Semester 2</span>
+                <div class="sgpa-track"><i class="sgpa-fill" data-width="91.1%"></i></div>
+                <span class="sgpa-val">9.11</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div id="rpanel-ach" class="resume-tabpanel" role="tabpanel" aria-labelledby="rtab-ach" hidden>
+          <article class="dossier-item">
+            <div class="dossier-row">
+              <h3>7+ Hackathons</h3>
+              <span class="dossier-tag">National &amp; Campus</span>
+            </div>
+            <p class="dossier-desc">Including 36-hour HackIndia and 24-hour Sphinx 2026 at MNIT Jaipur, earning participation certificates.</p>
+          </article>
+          <article class="dossier-item">
+            <div class="dossier-row">
+              <h3>LeetCode 50 Days Badge</h3>
+              <span class="dossier-tag">2026</span>
+            </div>
+            <p class="dossier-desc">Solved 63 problems with consistent daily DSA practice. Certifications: NPTEL Modern C++, HackerRank Python (Basic), Google Analytics &amp; IBM AI Practitioner.</p>
+          </article>
+        </div>
+        <div id="rpanel-stk" class="resume-tabpanel" role="tabpanel" aria-labelledby="rtab-stk" hidden>
+          <div class="stack-groups">
+            <div>
+              <span class="stack-group-label">Languages</span>
+              <div class="stack-pills"><span>C</span><span>C++</span><span>Python</span><span>JavaScript</span></div>
+            </div>
+            <div>
+              <span class="stack-group-label">Web &amp; Data</span>
+              <div class="stack-pills"><span>React</span><span>FastAPI</span><span>HTML</span><span>CSS</span><span>REST APIs</span><span>MongoDB</span><span>SQLite</span></div>
+            </div>
+            <div>
+              <span class="stack-group-label">Tools &amp; Foundations</span>
+              <div class="stack-pills"><span>Git</span><span>GitHub</span><span>DSA</span><span>OOP</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="resume-actions">
+        <a class="resume-download" href="/manas-resume.pdf" download="Manas-Shrivastav-Resume.pdf">Download PDF <span class="resume-action-arrow" aria-hidden="true">&#8595;</span></a>
+        <a class="resume-open" href="/manas-resume.pdf" target="_blank" rel="noopener noreferrer">Open full PDF <span class="resume-action-arrow" aria-hidden="true">&#8599;</span></a>
+        <button type="button" class="resume-inspect">Inspect sheet <span aria-hidden="true">&#10530;</span></button>
+      </div>
+    </div>
+    <div class="resume-deck-wrap">
+      <div class="resume-glow" aria-hidden="true"></div>
+      <button type="button" class="resume-deck" aria-label="Open full-size resume preview">
+        <span class="resume-backsheet resume-backsheet--1" aria-hidden="true"></span>
+        <span class="resume-backsheet resume-backsheet--2" aria-hidden="true"></span>
+        <div id="resume-sheet-preview" class="resume-sheet" data-theme="night">
+          <span class="resume-sheet-scan" aria-hidden="true"></span>
+          <div class="rs-top">
+            <div>
+              <h3 class="rs-name">Manas Shrivastav</h3>
+              <p class="rs-head-meta">Jaipur, Rajasthan &#183; +91 76889 59421 &#183; manasshrivastav59@gmail.com</p>
+              <span class="rs-link">github.com/manasshrivastavv</span>
+              <span class="rs-link">linkedin.com/in/manas-shrivastav-8a19313bb</span>
+            </div>
+            <img class="rs-photo" src="/manas-photo.jpg" alt="Portrait of Manas Shrivastav" loading="lazy">
+          </div>
+          <div class="rs-sec">
+            <h4 class="rs-sec-title">Education</h4>
+            <p class="rs-item-title">Arya College of Engineering</p>
+            <p class="rs-item-meta">B.Tech in Computer Science and Engineering, expected 2029</p>
+            <p class="rs-item-meta">SGPA: 8.11 (Semester 1), 9.11 (Semester 2)</p>
+          </div>
+          <div class="rs-sec">
+            <h4 class="rs-sec-title">Experience</h4>
+            <p class="rs-item-title">Python Programming Intern <span>&#8212; Grras Solutions Pvt. Ltd.</span></p>
+            <p class="rs-item-meta">Jaipur, Rajasthan &#183; 2026 &#183; Internship completion certificate earned</p>
+          </div>
+          <div class="rs-sec">
+            <h4 class="rs-sec-title">Projects</h4>
+            <div class="rs-proj">
+              <p class="rs-item-title">Sanchay <span>&#8212; Government Scheme and LIC Plan Finder</span></p>
+              <ul class="rs-list">
+                <li>Matches users with savings schemes and LIC plans using age, goals, and budget (React, FastAPI).</li>
+                <li>Includes rule-based eligibility checks and Sakhi, a Hindi &amp; English assistant.</li>
+              </ul>
+            </div>
+            <div class="rs-proj">
+              <p class="rs-item-title">FraudScope AI <span>&#8212; Suspicious Advertisement Detection</span></p>
+              <ul class="rs-list">
+                <li>Combines OCR, rules, and a text classifier to flag ads and group cases by shared phone, UPI ID, or URL.</li>
+                <li>FastAPI + SQLite backend supporting a review dashboard and PDF case reports.</li>
+              </ul>
+            </div>
+            <div class="rs-proj">
+              <p class="rs-item-title">CivicPulse AI <span>&#8212; Civic Issue Reporting Platform</span></p>
+              <ul class="rs-list">
+                <li>Residents report issues on a Leaflet map; admins review reports and spot duplicates.</li>
+              </ul>
+            </div>
+            <p class="rs-item-meta" style="margin-top:3px"><strong>More (7+ projects):</strong> Personal portfolio website, Campus Sarthi (C++), Python library management.</p>
+          </div>
+          <div class="rs-sec">
+            <h4 class="rs-sec-title">Technical Skills</h4>
+            <p class="rs-skills"><strong>Languages:</strong> C, C++, Python, JavaScript</p>
+            <p class="rs-skills"><strong>Web &amp; data:</strong> React, FastAPI, HTML, CSS, REST APIs, MongoDB, SQLite</p>
+            <p class="rs-skills"><strong>Foundations:</strong> Git, GitHub, data structures &amp; algorithms, OOP</p>
+          </div>
+          <div class="rs-sec">
+            <h4 class="rs-sec-title">Achievements</h4>
+            <ul class="rs-list">
+              <li>7+ hackathons, including 36-hour HackIndia &amp; 24-hour Sphinx 2026 at MNIT Jaipur.</li>
+              <li>LeetCode 50 Days Badge (2026) &#183; 63 problems solved.</li>
+            </ul>
+          </div>
+          <div class="rs-sec">
+            <h4 class="rs-sec-title">Certifications</h4>
+            <p class="rs-item-meta">Programming in Modern C++ (NPTEL), Python (Basic) (HackerRank), Google Analytics, IBM AI Practitioner</p>
+          </div>
+        </div>
+        <span class="resume-zoom-chip" aria-hidden="true">Click to inspect &#10530;</span>
+      </button>
+      <div class="resume-sheet-controls">
+        <span class="sheet-caption">A4 Preview &#183; Click sheet to expand</span>
+      </div>
+    </div>
+  </div>
+  <div class="resume-meta">
+    <span>1-Page PDF &#183; Updated 2026</span>
+    <a href="#contact">Ready to talk? Contact me &#8595;</a>
+  </div>
+</section>
+<dialog id="resume-modal" aria-label="Full-size resume preview">
+  <div class="rm-bar">
+    <span class="rm-title">Manas Shrivastav &#8212; Resume</span>
+    <div class="rm-tools">
+      <button type="button" class="rm-btn rm-zoom" aria-pressed="false">Zoom in +</button>
+      <a class="rm-link" href="/manas-resume.pdf" target="_blank" rel="noopener noreferrer">Open PDF &#8599;</a>
+      <a class="rm-link rm-link--primary" href="/manas-resume.pdf" download="Manas-Shrivastav-Resume.pdf">Download &#8595;</a>
+      <button type="button" class="rm-btn rm-close" aria-label="Close resume preview">Close &#215;</button>
+    </div>
+  </div>
+  <div class="rm-scroll">
+    <div class="rm-sheet-scale" data-zoom="out"></div>
+  </div>
+</dialog>
+<section id="contact" aria-labelledby="contact-title">
+  <canvas class="contact-canvas" aria-hidden="true"></canvas>
+  <header>
+    <a href="#resume">&#8593; Resume</a>
+    <nav class="contact-nav-right" aria-label="Contact navigation">
+      <a href="#projects">Projects &#8593;</a>
+      <a href="#home">Home &#8593;</a>
+    </nav>
+  </header>
+  <div class="contact-shell">
+    <div class="contact-intro">
+      <span class="contact-eyebrow"><i class="contact-pulse" aria-hidden="true"></i>OPEN TO OPPORTUNITIES &#183; CONTACT</span>
+      <h2 id="contact-title">Let&#8217;s build <em>something meaningful.</em></h2>
+      <p class="contact-lead">Available for software developer roles, full-stack collaborations, and interesting problems. Reach out directly through any channel below.</p>
+      <div class="contact-signoff">— Manas</div>
+      <div class="contact-cta-row">
+        <a class="contact-cta" href="mailto:manasshrivastav59@gmail.com">Say hello <span class="contact-cta-arrow" aria-hidden="true">&#8599;</span></a>
+        <button type="button" class="contact-copy-pill" data-copy="manasshrivastav59@gmail.com" aria-label="Copy email address manasshrivastav59@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span class="copy-label">Copy email</span>
+        </button>
+      </div>
+      <form class="contact-composer" novalidate>
+        <div class="composer-head">
+          <h3>Draft a message</h3>
+          <span>Direct mail</span>
+        </div>
+        <div class="composer-grid">
+          <div class="composer-field">
+            <label for="contact-name">Your name</label>
+            <input id="contact-name" name="name" type="text" placeholder="Jane Doe" autocomplete="name">
+          </div>
+          <div class="composer-field">
+            <label for="contact-subject">Subject</label>
+            <input id="contact-subject" name="subject" type="text" placeholder="Let's collaborate">
+          </div>
+        </div>
+        <div class="composer-field">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="3" placeholder="Tell me about the role, project, or idea&#8230;" required></textarea>
+        </div>
+        <div class="composer-actions">
+          <button type="submit" class="composer-submit">Open in email app <span aria-hidden="true">&#8599;</span></button>
+          <span class="composer-note">Addressed to manasshrivastav59@gmail.com</span>
+        </div>
+        <p class="composer-status" aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="contact-channels" aria-label="Contact channels">
+      <article class="contact-card contact-card--featured contact-card--gmail">
+        <div class="card-top">
+          <div class="card-identity">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </span>
+            <div class="card-label-row">
+              <span class="card-label">Gmail</span>
+              <span class="card-badge">Primary</span>
+            </div>
+          </div>
+          <button type="button" class="card-copy" data-copy="manasshrivastav59@gmail.com" aria-label="Copy Gmail address">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span class="copy-label">Copy</span>
+          </button>
+        </div>
+        <a class="card-link" href="mailto:manasshrivastav59@gmail.com">
+          <div class="card-value-wrap">
+            <span class="card-value">manasshrivastav59@gmail.com</span>
+            <span class="card-sub">Fastest way to reach me for roles &amp; projects</span>
+          </div>
+          <span class="card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      </article>
+      <article class="contact-card contact-card--phone">
+        <div class="card-top">
+          <div class="card-identity">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <span class="card-label">Mobile</span>
+          </div>
+          <button type="button" class="card-copy" data-copy="7688959421" aria-label="Copy mobile number">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span class="copy-label">Copy</span>
+          </button>
+        </div>
+        <a class="card-link" href="tel:7688959421">
+          <div class="card-value-wrap">
+            <span class="card-value">7688959421</span>
+            <span class="card-sub">Call or message directly</span>
+          </div>
+          <span class="card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      </article>
+      <article class="contact-card contact-card--linkedin">
+        <div class="card-top">
+          <div class="card-identity">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 8.5H3.56V19h3.38V8.5ZM5.25 3.5a1.97 1.97 0 1 0 0 3.94 1.97 1.97 0 0 0 0-3.94ZM20.44 12.63c0-3.22-1.72-4.72-4.01-4.72-1.85 0-2.68 1.02-3.14 1.73V8.5H9.91c.04.96 0 10.5 0 10.5h3.38v-5.86c0-.31.02-.63.11-.85.25-.63.82-1.27 1.78-1.27 1.25 0 1.76.96 1.76 2.37V19h3.5v-6.37Z"/></svg>
+            </span>
+            <span class="card-label">LinkedIn</span>
+          </div>
+        </div>
+        <a class="card-link" href="https://www.linkedin.com/in/manas-shrivastav-8a19313bb/" target="_blank" rel="noopener noreferrer">
+          <div class="card-value-wrap">
+            <span class="card-value">Manas Shrivastav</span>
+            <span class="card-sub">in/manas-shrivastav-8a19313bb</span>
+          </div>
+          <span class="card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      </article>
+      <article class="contact-card contact-card--github">
+        <div class="card-top">
+          <div class="card-identity">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.62-3.37-1.21-3.37-1.21-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.95c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.24 10.24 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"/></svg>
+            </span>
+            <span class="card-label">GitHub</span>
+          </div>
+        </div>
+        <a class="card-link" href="https://github.com/manasshrivastavv" target="_blank" rel="noopener noreferrer">
+          <div class="card-value-wrap">
+            <span class="card-value">manasshrivastavv</span>
+            <span class="card-sub">Source code &amp; open projects</span>
+          </div>
+          <span class="card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      </article>
+      <article class="contact-card contact-card--leetcode">
+        <div class="card-top">
+          <div class="card-identity">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 4.5 6 12l7.5 7.5"/><path d="M10.5 16.5h7.5"/></svg>
+            </span>
+            <span class="card-label">LeetCode</span>
+          </div>
+        </div>
+        <a class="card-link" href="https://leetcode.com/u/manasshrivastav59/" target="_blank" rel="noopener noreferrer">
+          <div class="card-value-wrap">
+            <span class="card-value">manasshrivastav59</span>
+            <span class="card-sub">DSA &amp; problem-solving profile</span>
+          </div>
+          <span class="card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      </article>
+    </div>
+  </div>
+  <footer class="contact-footer">
+    <div class="footer-brand">
+      <a class="footer-logo" href="#home">Manas.</a>
+      <span class="footer-role">Aspiring Software Developer &#183; Full Stack Developer</span>
+    </div>
+    <div class="footer-right">
+      <span>&#169; 2026 Manas Shrivastav</span>
+      <a class="footer-top" href="#home">Back to top &#8593;</a>
+    </div>
+  </footer>
+  <span id="contact-live" class="sr-only" aria-live="polite"></span>
+</section>
+<script type="module" src="/projects/resume.js"></script>
+<script type="module" src="/projects/contact.js"></script>
+<script type="module" src="/projects/certificates.js"></script>
+<script type="module" src="/projects/projects.js"></script>
+<script type="module" src="/section-nav.js"></script>
+<script type="module" src="/terminal.js"></script>
+<script type="module" src="/main.js"></script>
+</body></html>

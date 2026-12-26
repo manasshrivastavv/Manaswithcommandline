@@ -1,0 +1,92 @@
+/* Keep the portrait and the gallery in normal vertical flow. */
+#home,.project{position:relative;inset:auto;touch-action:pan-y pinch-zoom}
+#home{height:100dvh}
+#home h1{font:400 clamp(46px,5.6vw,110px)/.94 var(--font-serif);letter-spacing:-.035em}
+#home h1 span{display:block;width:max-content;padding-right:.1em}
+#home h1 span:last-child{font-style:italic;color:#d5d9bc}
+#home h1 canvas{position:absolute;inset:-35%;width:170%;height:170%;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){
+ #home h1:hover span{background:linear-gradient(110deg,currentColor 35%,#fff 50%,currentColor 65%) 100% 0/300% 100%;background-clip:text;-webkit-text-fill-color:transparent;animation:sweep 1.3s ease forwards}
+ @keyframes sweep{to{background-position:0 0}}
+}
+@media(max-width:1100px){#home h1{font-size:clamp(26px,5vw,45px)}}
+@media(max-width:700px){#home h1{font-size:clamp(24px,7vw,36px)}}
+.project{--accent:#b4c8a6;--rail:clamp(80px,12vh,130px);min-height:100dvh;display:grid;grid-template-rows:var(--rail) 1fr var(--rail);padding:0 6vw;cursor:auto;isolation:isolate}
+.project header,.project footer,.actions,.progress{display:flex;align-items:center}
+.project header,.project footer{justify-content:space-between;gap:18px}
+.project header{border-bottom:1px solid #f0e5c826}
+.project header,.project footer,.category,.stack,.project .intro p{font:12px var(--font-mono);letter-spacing:.1em;text-transform:uppercase}
+.project header a:first-child{font:32px var(--font-serif);letter-spacing:0;text-transform:none}
+.project header span,.category,.stack,.project .intro p{color:var(--accent)}
+.project a,.project button{color:inherit;text-decoration:none}
+.project button,.project .demo{border-radius:40px;border:1px solid #f0e5c855;background:none;cursor:pointer}
+.project button{width:48px;height:48px;font-size:21px;transition:background .25s,color .25s}
+.project button:disabled{opacity:.3;cursor:default}
+.project button:hover:enabled,.project .demo{color:var(--color-night);background:var(--color-paper)}
+.project a:hover{opacity:.8}
+.project :focus-visible{outline:2px solid var(--accent);outline-offset:6px}
+.art{position:absolute;inset:var(--rail) 0;z-index:-1;pointer-events:none}
+.slides{align-self:center}
+.slides section{width:46%;padding:40px 0}
+.slides .intro{position:absolute;inset:0;width:100%;padding:0;pointer-events:none}
+.intro h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.project .intro p{position:absolute;top:76%;width:100%;text-align:center;max-width:none;letter-spacing:.23em}
+.slides h2{font:400 6.6vw/1.05 var(--font-serif);letter-spacing:-.04em;margin:18px 0;white-space:nowrap}
+.project p{position:static;opacity:1;translate:none;transition:none;max-width:35ch;color:#d0cdbb;font-size:clamp(16px,1.32vw,23px);line-height:1.55}
+.stack{margin:24px 0 40px;font-size:11px}
+.actions{gap:28px;font-size:15px}
+.demo{padding:14px 23px}
+.source{border-bottom:1px solid #f0e5c866;padding:6px 0}
+.project footer{border-top:1px solid #f0e5c826}
+.progress{flex:1;gap:24px}
+.track{flex:1;height:1px;background:#f0e5c833}
+.track i{display:block;height:2px;background:var(--accent);width:25%;transition:width 1s var(--ease)}
+@media(max-width:820px),(max-aspect-ratio:1/1){
+ .project{--rail:68px}
+ .project header,.project footer{font-size:10px;gap:10px}
+ .project header a:first-child{font-size:25px}
+ .slides{align-self:end}
+ .slides section:not(.intro){width:100%;padding:240px 0 24px}
+ .slides h2{font-size:min(12vw,78px);margin:10px 0}
+ .project p{font-size:15px;max-width:50ch}
+ .project .intro p{top:69%;font-size:10px}
+ .stack{margin:16px 0 22px}
+ .project button{height:40px;width:40px}
+ .progress{gap:10px}
+ .instruction{letter-spacing:.02em}
+}
+@media(max-width:360px){.number{display:none}}
+@media(max-height:500px){.project{--rail:52px}.project .intro p{top:79%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:no-preference){
+ .slides section:not(.intro){transition:transform .3s ease,background-color .3s ease;padding-left:16px;border-left:1px solid transparent}
+ .slides section:not(.intro):hover{transform:translateX(8px);border-left-color:var(--accent)}
+ .slides section:not(.intro) h2{transition:color .25s ease}
+ .slides section:not(.intro):hover h2{color:var(--accent)}
+}
+#console-projects{min-height:100dvh;background:#151914;color:var(--color-paper);padding:6vw}
+#console-projects a{color:#c9d4b8;font:14px var(--font-mono);text-underline-offset:4px}
+#console-title{font:400 clamp(48px,8vw,110px)/1 var(--font-serif);margin:.5em 0}
+#console-projects details{border-top:1px solid #edf2db38}
+#console-projects summary{padding:18px 0;font:400 clamp(21px,3vw,38px) var(--font-serif);cursor:pointer}
+.console-detail{padding:0 0 24px}
+.console-detail p{position:static;opacity:1;margin:0 0 12px}
+@media(prefers-reduced-motion:no-preference){details[open] .console-detail{animation:console-reveal .3s ease-out}@keyframes console-reveal{from{opacity:0;transform:translateY(-5px)}}}
+.console-browser{position:relative;display:flow-root}
+.console-detail{padding:24px;border:1px solid #59654f;background:linear-gradient(125deg,#232c21,#161d18);border-radius:12px}
+.console-detail h3{font:400 clamp(32px,4vw,68px)/1.04 var(--font-serif);margin:16px 0}
+.console-language,.console-detail li{font:13px var(--font-mono);color:#bbd5b2}
+.console-detail p{max-width:52ch;line-height:1.55}
+.console-detail ul{padding:0;margin:22px 0;list-style:none}
+.console-detail li{margin:8px 0}
+.console-detail li::before{content:'> ';color:#84a594}
+.terminal-preview{margin:18px 0;padding:16px;border:1px solid #52644d;border-radius:8px;background:#101610;color:#c9e5ac;font:13px var(--font-mono)}
+.terminal-preview span{color:#a5b49e}
+.terminal-preview pre{min-height:4.8em;white-space:pre-wrap;line-height:1.6;font:inherit;line-height:1.6}
+.terminal-preview button{background:#223323;border:1px solid #66805c;border-radius:4px;color:inherit;font:inherit;padding:8px 12px;cursor:pointer}
+@media(min-width:900px){#console-projects .console-browser{min-height:45rem}}
+#console-projects details[open] summary{color:#c4dfb5}
+@media(min-width:900px){
+ .console-browser{min-height:30rem;padding-right:56%}
+ .console-detail{position:absolute;top:0;right:0;width:51%;padding:clamp(24px,3vw,48px)}
+}
